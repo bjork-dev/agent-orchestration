@@ -1,0 +1,51 @@
+{
+  "projects": [
+    {
+      "name": "Mona's Onboarding Portal",
+      "owner": "Mona Lisa",
+      "status": "active",
+      "recentActivity": "Shipped the new contributor checklist to staging.",
+      "priority": "high",
+      "summary": "A friendly guide that helps new contributors make their first pull request."
+    },
+    {
+      "name": "Octocat Release Train",
+      "owner": "Hubert Nguyen",
+      "status": "at-risk",
+      "recentActivity": "Two release blockers remain open ahead of Friday's cut.",
+      "priority": "high",
+      "summary": "Coordinates weekly releases across all Octocat services."
+    },
+    {
+      "name": "Docs Search Revamp",
+      "owner": "Priya Patel",
+      "status": "blocked",
+      "recentActivity": "Waiting on search index access from the platform team.",
+      "priority": "medium",
+      "summary": "Faster, more relevant search across the documentation site."
+    },
+    {
+      "name": "Legacy Dashboard Migration",
+      "owner": "Sam Okafor",
+      "status": "on-hold",
+      "recentActivity": "Paused until the Q3 planning cycle completes.",
+      "priority": "low",
+      "summary": "Moves the old reporting dashboards to the new component library."
+    },
+    {
+      "name": "Community Newsletter Automation",
+      "owner": "Lena Fischer",
+      "status": "completed",
+      "recentActivity": "Final retrospective published and automation handed over to the community team.",
+      "priority": "low"
+    },
+    {
+      "name": "Cross-Team Accessibility Audit and Remediation Programme for All Customer-Facing Web Applications and Internal Tooling",
+      "owner": "Aisha Rahman",
+      "status": "active",
+      "recentActivity": "Completed keyboard navigation reviews for twelve applications, logged forty-three findings, triaged them with each owning team, and scheduled the first remediation sprint for next week.",
+      "priority": "medium",
+      "summary": "Audits products against WCAG 2.2 AA and tracks fixes to completion."
+    }
+  ]
+}
